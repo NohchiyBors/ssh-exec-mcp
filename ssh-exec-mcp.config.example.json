@@ -1,0 +1,13 @@
+{
+  "hosts": {
+    "linux": {
+      "name": "linux",
+      "hostname": "192.0.2.1",
+      "port": 22,
+      "username": "you",
+      "authType": "password"
+    }
+  },
+  "templates": {},
+  "groups": {}
+}

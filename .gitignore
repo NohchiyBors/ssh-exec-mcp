@@ -1,0 +1,46 @@
+# Build output
+dist/
+
+# Dependencies
+node_modules/
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Logs
+*.log
+logs/
+
+# Runtime config (may contain credentials)
+.ssh-exec-mcp/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Local MCP config (copy from ssh-exec-mcp.config.example.json)
+ssh-exec-mcp.config.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# SSH keys — never commit
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+id_ecdsa*
+
+# Temp
+tmp/
+.tmp/
